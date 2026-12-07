@@ -1,0 +1,38 @@
+{
+  "name": "dayan-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Traditional East Asian Calendar, Lunar/GanZhi Almanac, and 27-Mansion Sukuyo Astrology MCP Server & CLI.",
+  "type": "module",
+  "bin": {
+    "dayan-mcp": "./bin/dayan-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/calendar.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/dayan-mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "chinese-calendar",
+    "lunar-calendar",
+    "ganzhi",
+    "almanac",
+    "sukuyo",
+    "astrology",
+    "east-asian-calendar",
+    "dayan",
+    "bixialab"
+  ],
+  "author": "BixiaLab Studio <support@bixialab.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riverbii/dayan-mcp.git"
+  },
+  "homepage": "https://dayan.bixialab.com/",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
