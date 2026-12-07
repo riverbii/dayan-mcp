@@ -1,6 +1,12 @@
 # dayan-mcp
 
+[![dayan-mcp MCP server](https://glama.ai/mcp/servers/riverbii/dayan-mcp/badges/score.svg)](https://glama.ai/mcp/servers/riverbii/dayan-mcp)
+
 Zero-dependency **Model Context Protocol (MCP) Server & CLI** for Traditional East Asian Calendar calculations:
+
+## Glama MCP Server Listing
+
+Browse tool schemas, check quality scores, or try this server online using [MCP Inspector](https://glama.ai/mcp/inspector) at [dayan-mcp on Glama](https://glama.ai/mcp/servers/riverbii/dayan-mcp).
 
 - **Chinese Lunar Calendar conversion** (`1901–2100`, including leap months)
 - **Sexagenary Year & Day GanZhi (干支)** + Chinese Zodiac + **28-Mansion Daily Almanac (值日星宿 / 七曜)**
